@@ -31,3 +31,9 @@ Projeto de **Business Intelligence e Engenharia de Dados** de ponta a ponta simu
 * **Hierarquia Comercial:** 1 gerente e 3 agentes fixos por unidade (18 gerentes e 54 agentes no total).
 * **Base de Clientes:** 300 clientes distintos (`id_cliente` de `10001` a `10300`) com vínculo estável de nome, cidade e UF.
 * **Critério de Realizado:** Somente propostas com status **`Aprovada`** ou **`Paga`** compõem o valor realizado.
+
+
+Segue print do projeto
+
+
+<img width="1444" height="811" alt="image" src="https://github.com/user-attachments/assets/5403e06f-b8c4-46e3-89fe-e0bb0eba9790" />

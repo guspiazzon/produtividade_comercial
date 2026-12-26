@@ -36,4 +36,5 @@ Projeto de **Business Intelligence e Engenharia de Dados** de ponta a ponta simu
 Segue print do projeto
 
 
-<img width="1444" height="811" alt="image" src="https://github.com/user-attachments/assets/5403e06f-b8c4-46e3-89fe-e0bb0eba9790" />
+<img width="1441" height="809" alt="image" src="https://github.com/user-attachments/assets/5a34d706-7fae-4963-a12c-373f03ced210" />
+
